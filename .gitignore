@@ -1,0 +1,13 @@
+# Compiled binaries, object files and generated log files
+*.exe
+*.out
+*.o
+*.obj
+*.log
+lab4_logs.json
+shop_app
+
+# Editor / OS junk
+.vscode/
+.DS_Store
+Thumbs.db
