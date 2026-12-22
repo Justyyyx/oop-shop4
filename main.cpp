@@ -16,6 +16,9 @@
 
 #ifdef _WIN32
 #include <windows.h>
+#ifdef ERROR
+#undef ERROR
+#endif
 #endif
 
 // Compile-time проверка запрета независимого копирования RAII-владельца файла
